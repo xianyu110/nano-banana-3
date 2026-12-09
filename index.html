@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nano Banana 3 API 国内接入 | TryAllAPI</title>
+<meta name="description" content="Nano Banana 3 是 Google 2026-12-08 发布的新一代图像模型：对象级编辑、透明背景、图层拆分。TryAllAPI 提供国内直连的 OpenAI 兼容图像接口，一个 Key 接入多家模型。">
+<meta name="keywords" content="Nano Banana 3,gemini-nano-banana-3,Nano Banana API,TryAllAPI,图像生成 API,国内直连">
+<link rel="canonical" href="https://xianyu110.github.io/nano-banana-3/">
+<meta property="og:type" content="website"><meta property="og:title" content="Nano Banana 3 API 国内接入 | TryAllAPI">
+<meta property="og:description" content="对象级编辑、透明背景、图层拆分。用 TryAllAPI 的一个 Key，国内直连调用图像模型。">
+<meta property="og:url" content="https://xianyu110.github.io/nano-banana-3/"><meta property="og:image" content="https://xianyu110.github.io/nano-banana-3/assets/og.svg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+</head><body>
+<header><div class="wrap nav">
+<a class="logo" href="#"><i>T</i>TryAllAPI</a>
+<nav><a href="#features">能力</a><a href="#cases">场景</a><a href="#pricing">价格</a><a href="#api">接入</a><a href="#channels">渠道</a><a href="#faq">FAQ</a></nav>
+<a class="btn p" href="https://tryallapi.com/register?aff=5A6A" target="_blank" rel="noopener">注册获取 Key</a>
+</div></header>
+
+<main>
+<div class="hero"><div class="wrap">
+<span class="tag">Google 新一代图像模型 · 2026-12-08 发布</span>
+<h1>Nano Banana 3<br><em>国内直连 API 接入</em></h1>
+<p class="sub">选中一个物体，只改它；透明背景直接出；整张图还能拆成图层。用 TryAllAPI 的一个 Key、一套 OpenAI 兼容接口，在国内网络下接入图像模型。</p>
+<div class="cta"><a class="btn p" href="https://tryallapi.com/register?aff=5A6A" target="_blank" rel="noopener">免费注册，创建 Key</a><a class="btn o" href="#api">查看调用示例</a></div>
+<div class="notice">📌 状态说明（2026-12-09 核对）：TryAllAPI 公开价目暂未看到 <code>gemini-nano-banana-3</code>，上架后可用同一接口调用，价格以控制台为准。现在可先用已上架的 Nano Banana 2.1 等图像模型跑通流程。</div>
+<div class="art"><svg viewBox="0 0 880 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="图层拆分示意图">
+<defs><linearGradient id="a" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffd23f"/><stop offset="1" stop-color="#ff8a3d"/></linearGradient>
+<linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1c2236"/><stop offset="1" stop-color="#2a2150"/></linearGradient>
+<pattern id="chk" width="20" height="20" patternUnits="userSpaceOnUse"><rect width="10" height="10" fill="#222838"/><rect x="10" y="10" width="10" height="10" fill="#222838"/><rect x="10" width="10" height="10" fill="#1a1f2d"/><rect y="10" width="10" height="10" fill="#1a1f2d"/></pattern></defs>
+<rect width="880" height="400" fill="#0e1119"/>
+<g transform="translate(40,40)"><rect width="230" height="320" rx="16" fill="url(#b)" stroke="#2b3350"/><circle cx="170" cy="70" r="34" fill="#ffd23f" opacity=".85"/><path d="M0 250 L70 170 L130 230 L180 190 L230 250 V304 a16 16 0 0 1-16 16 H16 a16 16 0 0 1-16-16z" fill="#2c3a63"/>
+<path d="M95 120c40-30 90 10 80 70-10 50-60 70-100 40 30 5 60-5 65-40 3-30-20-50-45-70z" fill="url(#a)" transform="translate(-10,0)"/>
+<text x="115" y="300" text-anchor="middle" fill="#8f9ab8" font-size="14" font-family="sans-serif">原图</text></g>
+<g transform="translate(300,170)" fill="none" stroke="#ffd23f" stroke-width="3" stroke-linecap="round"><path d="M0 30h60M45 15l15 15-15 15"/></g>
+<g transform="translate(390,50)"><rect width="200" height="110" rx="12" fill="url(#chk)" stroke="#2b3350"/><path d="M70 20c32-22 70 8 62 52-8 38-46 52-76 30 22 4 46-4 50-30 2-22-16-38-36-52z" fill="url(#a)"/><text x="100" y="128" text-anchor="middle" fill="#8f9ab8" font-size="13" font-family="sans-serif">物体层 · 透明背景</text></g>
+<g transform="translate(390,200)"><rect width="200" height="70" rx="12" fill="url(#b)" stroke="#2b3350"/><path d="M0 50 L50 20 L100 45 L150 25 L200 50 V58 a12 12 0 0 1-12 12 H12 a12 12 0 0 1-12-12z" fill="#2c3a63"/><text x="100" y="92" text-anchor="middle" fill="#8f9ab8" font-size="13" font-family="sans-serif">背景层</text></g>
+<g transform="translate(390,300)"><rect width="200" height="56" rx="12" fill="#151a28" stroke="#2b3350"/><text x="100" y="34" text-anchor="middle" fill="#ffd23f" font-size="20" font-weight="700" font-family="sans-serif">BANANA 3</text><text x="100" y="74" text-anchor="middle" fill="#8f9ab8" font-size="13" font-family="sans-serif">文字层 · 可继续编辑</text></g>
+<g transform="translate(640,70)"><rect width="200" height="260" rx="16" fill="#12161f" stroke="#2b3350"/><text x="100" y="40" text-anchor="middle" fill="#e8ebf2" font-size="16" font-weight="700" font-family="sans-serif">一句话改一处</text>
+<rect x="18" y="62" width="164" height="54" rx="10" fill="#1b2030"/><text x="30" y="86" fill="#98a1b5" font-size="12" font-family="sans-serif">把香蕉改成蓝色</text><text x="30" y="104" fill="#98a1b5" font-size="12" font-family="sans-serif">其余保持不变</text>
+<rect x="18" y="132" width="164" height="30" rx="15" fill="url(#a)"/><text x="100" y="152" text-anchor="middle" fill="#1a1300" font-size="13" font-weight="700" font-family="sans-serif">生成</text>
+<circle cx="45" cy="205" r="14" fill="#ffd23f"/><circle cx="85" cy="205" r="14" fill="#5eead4"/><circle cx="125" cy="205" r="14" fill="#7c8cff"/><circle cx="165" cy="205" r="14" fill="#ff7a90"/><text x="100" y="244" text-anchor="middle" fill="#8f9ab8" font-size="12" font-family="sans-serif">十六进制色值改色</text></g>
+</svg></div>
+</div></div>
+
+<section id="features"><div class="wrap">
+<div class="h2"><h2>Nano Banana 3 能做什么</h2><p>以下能力来自 Google 官方发布说明</p></div>
+<div class="grid g3"><div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 4l7 16 2.5-6.5L20 11z"/></svg></div><h3>对象级精确编辑</h3><p>点选、涂抹或用一句话指定某个物体，只改它，其余画面保持原样。</p></div><div class="card"><div class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M3 12h18M12 3v18"/></svg></div><h3>透明背景直出</h3><p>生成可直接叠进设计稿的透明底素材，省掉抠图这一步。</p></div><div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></svg></div><h3>图层拆分</h3><p>把一张图拆成背景、物体、文字多个图层，后期更好改。</p></div><div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M3 12a9 9 0 0 1 15-6.7L21 8"/><path d="M21 3v5h-5M21 12a9 9 0 0 1-15 6.7L3 16"/><path d="M3 21v-5h5"/></svg></div><h3>多轮编辑不跑偏</h3><p>连续改图时人物、商品和构图更稳定，适合反复打磨。</p></div><div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 6V4h16v2M12 4v16M9 20h6"/></svg></div><h3>文字渲染与多语言</h3><p>画面里的文字更清晰，可按字体名重排，也能做多语言翻译。</p></div><div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></div><h3>1K 到 8K 输出</h3><p>原生 1K / 2K，可放大到 4K / 8K，并支持多张参考图保持品牌风格。</p></div></div>
+<p class="small">来源：<a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/" target="_blank" rel="noopener">Google 官方博客</a> · <a href="https://deepmind.google/models/nano-banana/nano-banana-3/" target="_blank" rel="noopener">Google DeepMind 模型页</a></p>
+</div></section>
+
+<section class="alt" id="cases"><div class="wrap">
+<div class="h2"><h2>适合的使用场景</h2><p>从单张图到批量生产</p></div>
+<div class="grid g4"><div class="card"><h3>电商主图与详情页</h3><p>同一件商品换场景、换背景、换配色，批量出图时主体保持一致。</p></div><div class="card"><h3>海报与社媒配图</h3><p>文字渲染更准，海报标题、促销信息可以直接出在画面里。</p></div><div class="card"><h3>设计素材与 UI 稿</h3><p>透明背景加图层拆分，出来的图可以直接进设计软件继续改。</p></div><div class="card"><h3>品牌视觉统一</h3><p>用多张参考图锁定风格，系列图保持同一套视觉语言。</p></div></div>
+</div></section>
+
+<section id="pricing"><div class="wrap">
+<div class="h2"><h2>价格参考</h2><p>先看 Google 官方 API 的单张标价，再看 TryAllAPI 的接入方式</p></div>
+<div class="grid g4 price"><div class="card"><div class="sz">1K 输出</div><div class="v">$0.0336</div><div class="sz">每张 · Google 官方标价</div></div><div class="card"><div class="sz">2K 输出</div><div class="v">$0.0504</div><div class="sz">每张 · Google 官方标价</div></div><div class="card"><div class="sz">4K 输出</div><div class="v">$0.113</div><div class="sz">每张 · Google 官方标价</div></div><div class="card"><div class="sz">8K 输出</div><div class="v">$0.3402</div><div class="sz">每张 · Google 官方标价</div></div></div>
+<p class="small">Google AI Studio / Gemini Developer API 标价（2026-12-09 查看），以 <a href="https://aistudio.google.com/docs/pricing" target="_blank" rel="noopener">官方价格页</a> 为准。<br>TryAllAPI 上架该模型后的单价与分组倍率，以注册后控制台模型广场显示为准，这里不替它报价。</p>
+</div></section>
+
+<section class="alt" id="why"><div class="wrap">
+<div class="h2"><h2>为什么用 TryAllAPI 接入</h2><p>一个账号，把多家模型放进同一个工作流</p></div>
+<div class="grid g3">
+<div class="card"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></div><h3>国内直连</h3><p>提供主域名和国内节点两条线路，网络环境更省心。</p></div>
+<div class="card"><div class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M7 9h10M7 13h6"/></svg></div><h3>285 个模型</h3><p>模型广场覆盖 OpenAI、Anthropic、Google、xAI 等，对话、图像、音视频都有。</p></div>
+<div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M8 8l-4 4 4 4M16 8l4 4-4 4M14 5l-4 14"/></svg></div><h3>OpenAI 兼容</h3><p>沿用熟悉的请求格式，换 Base URL 和 Key 就能接入现有工具，同时支持 Gemini 原生格式。</p></div>
+</div>
+<div class="shots grid g2" style="margin-top:36px">
+<figure><img loading="lazy" src="https://upload.maynor1024.live/file/1796775768925_01-tryallapi-model-plaza.png" alt="TryAllAPI 模型广场截图"><figcaption>TryAllAPI 模型广场（2026-12-09 截图，共 285 个模型）</figcaption></figure>
+<figure><img loading="lazy" src="https://upload.maynor1024.live/file/1796775776236_02-gemini-nano-banana-3.png" alt="Gemini 界面里的 Nano Banana 3 入口"><figcaption>Gemini 官方界面截图，仅作说明。Nano Banana 3 是 Google 的产品，TryAllAPI 与 Google 无官方合作关系。</figcaption></figure>
+</div>
+</div></section>
+
+<section id="api"><div class="wrap">
+<div class="h2"><h2>三步接入</h2><p>注册、拿 Key、发请求</p></div>
+<div class="grid g3 steps">
+<div class="card"><h3>注册账号</h3><p>通过 <a href="https://tryallapi.com/register?aff=5A6A" target="_blank" rel="noopener" style="color:var(--y)">注册链接</a> 开通 TryAllAPI 账号。</p></div>
+<div class="card"><h3>创建 API Key</h3><p>在控制台创建 Key，先用小额度试跑一张图，确认输出格式。</p></div>
+<div class="card"><h3>调用模型</h3><p>在模型广场查看模型 ID，上架后把示例里的模型名换成 Nano Banana 3 即可。</p></div>
+</div>
+<div class="code" style="margin-top:40px">
+<div class="tabs"><button data-k="py">Python</button><button data-k="curl">cURL</button><button data-k="js">JavaScript</button></div>
+<div class="bar"><i></i><i></i><i></i></div>
+<pre><code id="code"></code></pre>
+<p class="small">示例中的 Key 为占位符 <code>YOUR_API_KEY</code>。请求参数以 <a href="https://docs.tryallapi.com" target="_blank" rel="noopener">TryAllAPI 文档</a> 和控制台为准；国内节点 Base URL：<code>https://api.tryallapi.com/v1</code>。</p>
+</div>
+</div></section>
+
+<section class="alt" id="channels"><div class="wrap">
+<div class="h2"><h2>国内使用渠道速览</h2><p>完整对比见仓库 README</p></div>
+<div class="tw"><table>
+<tr><th>你的情况</th><th>推荐方式</th><th>说明</th></tr>
+<tr><td>开发者，要接进程序和工作流</td><td><a href="https://tryallapi.com/register?aff=5A6A" target="_blank" rel="noopener" style="color:var(--y)"><b>API：TryAllAPI</b></a></td><td>一个 Key 接多家模型，适合批量和自动化</td></tr>
+<tr><td>不想折腾，网页直接出图</td><td>网页直接用</td><td>在浏览器里生成和改图，无需部署</td></tr>
+<tr><td>想用 Gemini 官方界面</td><td>镜像站 / 代充</td><td>第三方服务，下单前请看清售后说明</td></tr>
+</table></div>
+<p class="small">镜像站、代充和 API 中转都是第三方服务，不是 Google 官方渠道，也未获得 Google 授权。完整渠道链接见 <a href="https://github.com/xianyu110/nano-banana-3#readme" target="_blank" rel="noopener">README</a>。</p>
+</div></section>
+
+<section id="faq"><div class="wrap">
+<div class="h2"><h2>常见问题</h2></div>
+<div class="faq"><details><summary>现在能在 TryAllAPI 上调用 Nano Banana 3 吗？</summary><p>截至 2026-12-09，TryAllAPI 公开价目里还没有看到 gemini-nano-banana-3，页面按“即将上架”处理。当前可以先用价目里已有的 gemini-nano-banana-2.1、gemini-3-pro-image 等图像模型跑通流程，上架后只需把模型名换成控制台里显示的新 ID。</p></details><details><summary>TryAllAPI 上的价格是多少？</summary><p>这里不写未上架模型的价格。具体单价和分组倍率以注册后控制台模型广场显示为准。上面的 1K–8K 价格是 Google 官方 API 标价，仅供参考。</p></details><details><summary>TryAllAPI 是 Google 官方渠道吗？</summary><p>不是。TryAllAPI 是第三方 API 聚合服务，与 Google 没有官方授权或合作关系。Nano Banana 是 Google 的产品名。</p></details><details><summary>接口格式是什么？</summary><p>提供 OpenAI 兼容格式，同时支持 Gemini 原生格式，按你的工具选择。示例里的 Base URL 是 https://tryallapi.com/v1，另有国内节点 https://api.tryallapi.com，具体以文档为准。</p></details><details><summary>生成的图片带水印吗？</summary><p>按 Google 官方说明，Nano Banana 3 生成或编辑的图片带 SynthID 隐形水印和 C2PA 内容凭证，这是官方设计。</p></details><details><summary>生成的图能商用吗？</summary><p>不同模型、渠道的条款不同。商用前请查看 Google 对应产品的使用条款和 TryAllAPI 的服务条款。</p></details><details><summary>还有哪些国内使用方式？</summary><p>除了 API，还有网页直接用和镜像站两类方式，整理在仓库的 README 里：https://github.com/xianyu110/nano-banana-3</p></details></div>
+</div></section>
+
+<div class="final"><div class="wrap">
+<h2>准备好了就开始调用</h2>
+<p style="color:var(--mu);margin:0 0 28px">注册 TryAllAPI，创建 Key，先用已上架的图像模型跑通流程。</p>
+<a class="btn p" href="https://tryallapi.com/register?aff=5A6A" target="_blank" rel="noopener">立即注册 TryAllAPI</a>
+</div></div>
+</main>
+
+<footer><div class="wrap">
+<div>© 2026 TryAllAPI · 第三方 API 聚合服务，与 Google 无官方授权或合作关系。Nano Banana 为 Google 的产品名称。</div>
+<div><a href="https://tryallapi.com" target="_blank" rel="noopener">tryallapi.com</a> · <a href="https://docs.tryallapi.com" target="_blank" rel="noopener">文档</a> · <a href="https://github.com/xianyu110/nano-banana-3" target="_blank" rel="noopener">GitHub</a></div>
+</div></footer>
+<script src="assets/main.js"></script>
+</body></html>
